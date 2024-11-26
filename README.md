@@ -33,7 +33,7 @@ Miscellaneous:</br>
 
 ### Cloning Simulation Notebook ###
 
-git clone https://bitbucket.org/iAnalytica/aiclinician/src/main/hpylori-ai-clinician.git
+git clone https://bitbucket.org/iAnalytica/aiclinician/src/main/hpylori-ai-clinician.git</br>
 cd hpylori-ai-clinician
 
 pip install numpy pandas matplotlib seaborn torch dataframe_image scikit-learn
