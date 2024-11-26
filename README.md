@@ -16,6 +16,8 @@ Note: Notebooks 1 and 2 require the Hp-EuReg dataset which is currently not publ
 
 ### Package Requirements ###
 
+This project relies on Python version 3.8 or later. 
+
 The notebooks rely on the following Python packages:
 
 Standard libraries:</br>
@@ -55,6 +57,6 @@ This project is released under the MIT License. See the LICENSE file for details
 **Email:** ksh22@ic.ac.uk</br>
 
 **Name:** Dr. Kirill Veselkov</br>
-**Role:** Corresponding Author</br>
+**Role:** Corresponding Author, Manuscript</br>
 **Affiliation:** Imperial College London</br>
 **Email:** ksh22@ic.ac.uk</br>
