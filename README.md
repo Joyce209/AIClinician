@@ -2,7 +2,7 @@
 
 ### The *H. Pylori* AI Clinician ###
 
-This repository contains Jupyter notebooks for the *H. Pylori* AI Clinician, a novel reinforcement learning method designed to assist in clinical decision-making for H. pylori infection treatment. The project demonstrates data preprocessing, model training, and validation, as well as simulations using artificial data to showcase the model's utility.
+This repository contains Jupyter notebooks for the *H. Pylori* AI Clinician, a novel reinforcement learning method designed to assist in clinical decision-making for *H. pylori* infection treatment. The project demonstrates data preprocessing, model training, and validation, as well as simulations using artificial data to showcase the model's utility.
 
 Version 1.0.0
 
