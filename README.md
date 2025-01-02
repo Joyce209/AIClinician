@@ -59,4 +59,4 @@ This project is released under the MIT License. See the LICENSE file for details
 **Name:** Dr. Kirill Veselkov</br>
 **Role:** Corresponding Author, Manuscript</br>
 **Affiliation:** Imperial College London</br>
-**Email:** ksh22@ic.ac.uk</br>
+**Email:** kirill.veselkov04@imperial.ac.uk</br>
